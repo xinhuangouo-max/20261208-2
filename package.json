@@ -1,0 +1,13 @@
+{
+  "name": "multiplayer-quiz-game-server",
+  "version": "1.0.0",
+  "description": "使用 Express 與 Socket.io 建置的即時多人遊戲與排行榜伺服器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}

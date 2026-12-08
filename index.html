@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小鎮集章多人探索遊戲</title>
+  <!-- 載入 p5.js -->
+  <script src="libraries/p5.min.js"></script>
+  <!-- 直接從老師的全班共用伺服器匯入 mp.js（不需額外撰寫 mp.js） -->
+  <script src="https://cfchen58.synology.me:3443/mp.js"></script>
+  <!-- 設定 Three.js 模組路徑 -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: #8fd3e0;
+    }
+  </style>
+</head>
+<body>
+  <script type="module" src="sketch.js"></script>
+</body>
+</html>
